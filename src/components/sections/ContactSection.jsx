@@ -7,10 +7,10 @@ export function ContactSection() {
   const [copied, setCopied] = useState(null)
 
   const socials = [
-    { icon: <Mail size={20} />, label: 'Email', value: profile.email, href: `mailto:${profile.email}`, color: '#C6A875' },
-    { icon: <Github size={20} />, label: 'GitHub', value: '@muhamadfadil316', href: profile.github, color: '#E2CC9B' },
-    { icon: <Linkedin size={20} />, label: 'LinkedIn', value: 'Muhamad Fadil', href: profile.linkedin, color: '#B99158' },
-    { icon: <Instagram size={20} />, label: 'Instagram', value: '@fadilorsy', href: profile.instagram, color: '#D2B47C' },
+    { icon: <Mail size={20} />, label: 'Email', value: profile.email, href: `mailto:${profile.email}`, color: '#8ABEFF' },
+    { icon: <Github size={20} />, label: 'GitHub', value: '@muhamadfadil316', href: profile.github, color: '#EAF5FF' },
+    { icon: <Linkedin size={20} />, label: 'LinkedIn', value: 'Muhamad Fadil', href: profile.linkedin, color: '#72AFFF' },
+    { icon: <Instagram size={20} />, label: 'Instagram', value: '@fadilorsy', href: profile.instagram, color: '#B5D7FF' },
   ]
 
   return (
@@ -19,7 +19,7 @@ export function ContactSection() {
         <SectionTitle
           label="Contact"
           title="Mari terhubung!"
-          subtitle="Terbuka untuk kolaborasi, diskusi teknologi, atau sekadar ngobrol."
+          subtitle="Kolaborasi, teknologi, atau sekadar ngobrol."
         />
 
         <div className="grid gap-12">
@@ -41,9 +41,6 @@ export function ContactSection() {
                   </>
                 )}
               </div>
-              <p className="text-text-dim text-sm leading-relaxed">
-                Saya terbuka untuk peluang freelance, full-time, maupun kolaborasi open-source. Response time biasanya &lt; 24 jam.
-              </p>
             </div>
 
             {socials.map((s) => (

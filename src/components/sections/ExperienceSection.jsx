@@ -2,12 +2,12 @@ import { experiences } from '../../data'
 import { SectionWrapper, SectionTitle } from '../ui/SectionWrapper'
 
 const typeColors = {
-  Organisasi: '#B99158',
-  Komunitas: '#D2B47C',
-  Magang: '#C8A56E',
-  Prestasi: '#D8BB84',
-  Kepanitiaan: '#E2CC9B',
-  Program: '#A98C63',
+  Organisasi: '#8ABEFF',
+  Komunitas: '#B5D7FF',
+  Magang: '#86B8F2',
+  Prestasi: '#EAF5FF',
+  Kepanitiaan: '#DCEEFF',
+  Program: '#72AFFF',
 }
 
 export function ExperienceSection() {
@@ -16,8 +16,7 @@ export function ExperienceSection() {
       <div className="max-w-3xl mx-auto">
         <SectionTitle
           label="Experience"
-          title="Perjalanan & Pengalaman"
-          subtitle="Organisasi, kepanitiaan, magang, dan pencapaian yang pernah saya jalani."
+          title="Pengalaman"
         />
 
         <div className="relative">

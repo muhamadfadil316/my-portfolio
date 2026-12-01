@@ -79,8 +79,7 @@ export function ProjectsSection() {
         <div className="max-w-6xl mx-auto">
           <SectionTitle
             label="Portfolio"
-            title="Proyek yang Saya Buat"
-            subtitle="Kumpulan karya dan proyek yang pernah saya kerjakan — dari web development hingga data mining."
+            title="Proyek Pilihan"
           />
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">

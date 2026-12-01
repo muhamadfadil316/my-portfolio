@@ -63,7 +63,7 @@ export function Navbar() {
           href={`mailto:${profile.email}`}
           className="hidden xl:flex items-center gap-2 px-4 py-2 bg-accent/8 border border-accent/20 text-accent text-sm font-medium rounded-full hover:bg-accent/14 hover:border-accent/30 transition-all duration-200"
         >
-          Open for opportunities
+          Hubungi saya
         </a>
 
         <button

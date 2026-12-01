@@ -8,8 +8,7 @@ export function AwardsSection() {
       <div className="max-w-6xl mx-auto">
         <SectionTitle
           label="Awards"
-          title="PENGHARGAAN"
-          subtitle="Kumpulan penghargaan yang saya terima selama mengikuti kegiatan dan perkuliahan."
+          title="Penghargaan"
         />
 
         <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">

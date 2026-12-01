@@ -11,7 +11,7 @@ export function HobbiesSection() {
         <SectionTitle
           label="Hobbies"
           title="Di luar coding..."
-          subtitle="Hal-hal yang bikin saya tetap waras dan terinspirasi."
+          subtitle="Di luar pekerjaan."
         />
 
         <div className="grid md:grid-cols-2 gap-12">
@@ -49,7 +49,7 @@ export function HobbiesSection() {
                   <div
                     className="relative w-14 h-14 rounded-2xl overflow-hidden flex-shrink-0 border border-white/10 shadow-[0_16px_32px_rgba(0,0,0,0.28)]"
                     style={{
-                      background: `linear-gradient(135deg, hsl(${(i * 47) % 360}, 42%, 24%), hsl(${(i * 47 + 120) % 360}, 36%, 12%))`,
+                      background: `linear-gradient(135deg, hsl(${205 + (i % 4) * 8}, 48%, 25%), hsl(${215 + (i % 4) * 6}, 42%, 12%))`,
                     }}
                   >
                     <div
@@ -74,7 +74,7 @@ export function HobbiesSection() {
                     <span className="px-2 py-0.5 bg-surface border border-border text-text-dim text-xs rounded-full">
                       {item.genre}
                     </span>
-                    <span className="font-mono text-xs" style={{ color: `hsl(${(i * 47 + 180) % 360}, 70%, 65%)` }}>
+                    <span className="font-mono text-xs text-accent">
                       {item.mood}
                     </span>
                   </div>

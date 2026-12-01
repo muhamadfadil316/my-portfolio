@@ -7,8 +7,7 @@ export function ExpertiseSection() {
       <div className="max-w-6xl mx-auto">
         <SectionTitle
           label="Expertise"
-          title="Bidang yang saya kuasai"
-          subtitle="Fokus pada Artificial Intelligence dan AI for Business, didukung kemampuan public speaking, komunikasi, serta eksekusi digital."
+          title="Fokus Keahlian"
         />
 
         <div className="grid md:grid-cols-2 gap-6">

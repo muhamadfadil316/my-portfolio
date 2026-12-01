@@ -50,8 +50,7 @@ export function MCSection() {
         <div className="max-w-6xl mx-auto">
           <SectionTitle
             label="Public Speaking"
-            title="Dokumentasi MC & Acara"
-            subtitle="Pengalaman menjadi MC dan moderator di berbagai event kampus & nasional."
+            title="MC & Public Speaking"
           />
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">

@@ -24,15 +24,15 @@ export function HeroSection() {
     <section id="hero" className="relative isolate min-h-screen overflow-hidden">
       <div className="pointer-events-none absolute inset-0">
         <div
-          className="absolute -left-40 top-20 h-[26rem] w-[26rem] rounded-full bg-accent/10 blur-3xl"
+          className="absolute -left-40 top-20 h-[26rem] w-[26rem] rounded-full bg-accent/5 blur-3xl"
         />
         <div
-          className="absolute -right-36 top-1/3 h-96 w-96 rounded-full bg-accent-2/5 blur-3xl"
+          className="absolute -right-36 top-1/3 h-96 w-96 rounded-full bg-accent-2/[0.03] blur-3xl"
         />
         <div
-          className="absolute inset-0 opacity-[0.035]"
+          className="absolute inset-0 opacity-[0.02]"
           style={{
-            backgroundImage: "linear-gradient(rgba(198,168,117,1) 1px, transparent 1px), linear-gradient(90deg, rgba(198,168,117,1) 1px, transparent 1px)",
+            backgroundImage: "linear-gradient(rgba(138,190,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(138,190,255,1) 1px, transparent 1px)",
             backgroundSize: "72px 72px",
             maskImage: "linear-gradient(to bottom, black, transparent 85%)",
           }}
@@ -71,7 +71,7 @@ export function HeroSection() {
             <div className="mb-8 flex flex-col gap-3 sm:flex-row">
               <button
                 onClick={() => handleScroll("#expertise")}
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-accent px-6 py-3 font-semibold text-[#17130d] shadow-[0_14px_36px_rgba(198,168,117,0.18)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-accent-2 active:scale-[0.98] sm:w-auto"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#4F8FFF] px-6 py-3 font-semibold text-white shadow-[0_14px_36px_rgba(79,143,255,0.28)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#75A8FF] active:scale-[0.98] sm:w-auto"
               >
                 Explore my work <ArrowUpRight size={17} />
               </button>
@@ -131,7 +131,7 @@ export function HeroSection() {
             <div className="absolute inset-5 rounded-full bg-accent/10 blur-3xl" />
             <div className="relative w-full">
               <div className="absolute -inset-3 rounded-[2.25rem] border border-dashed border-accent/25" />
-              <div className="glow-purple relative z-10 aspect-[4/4.7] overflow-hidden rounded-[2rem] border border-accent/25 bg-surface shadow-[0_30px_80px_rgba(0,0,0,0.45)]">
+              <div className="glow-blue relative z-10 aspect-[4/4.7] overflow-hidden rounded-[2rem] border border-accent/25 bg-surface shadow-[0_30px_80px_rgba(0,0,0,0.45)]">
                 <img
                   src="/profile.JPEG"
                   alt={profile.name}
