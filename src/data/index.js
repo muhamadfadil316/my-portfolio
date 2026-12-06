@@ -47,16 +47,16 @@ export const expertiseAreas = [
     description: 'MC dan moderator untuk acara kampus hingga nasional.',
   },
   {
+    title: 'Administration',
+    description: 'Pengelolaan data, dokumen, dan alur kerja.',
+  },
+  {
     title: 'Social Media Specialist',
     description: 'Strategi konten dan media sosial yang konsisten.',
   },
   {
     title: 'Video Editor',
     description: 'Editing video promosi dan konten digital.',
-  },
-  {
-    title: 'Administration',
-    description: 'Pengelolaan data, dokumen, dan alur kerja.',
   },
   {
     title: 'Promoting',
@@ -270,7 +270,7 @@ export const experiences = [
   },
   {
     id: 2,
-    role: 'Master of Ceremony (MC) - Training Program',
+    role: 'Associate Eksternal Proxsis - Training Program',
     org: 'Proxsis Academy',
     period: 'Juli 2026 - Sekarang',
     type: 'Program',
@@ -285,6 +285,15 @@ export const experiences = [
     type: 'Kepanitiaan',
     description: 'Mengatur alur acara dan koordinasi kegiatan.',
     color: '#72AFFF',
+  },
+  {
+    id: 7,
+    role: 'Staf Administrasi Bagian Logistik',
+    org: 'Polres Bogor Cibinong',
+    period: '2023',
+    type: 'Perusahaan Pemerintah',
+    description: 'Digitalisasi administrasi logistik; efisiensi meningkat 30%.',
+    color: '#9CCAFF',
   },
   {
     id: 4,
@@ -312,15 +321,6 @@ export const experiences = [
     type: 'Organisasi',
     description: 'Mengelola media partner dan 20+ kemitraan lokal.',
     color: '#DCEEFF',
-  },
-  {
-    id: 7,
-    role: 'Staf Administrasi Bagian Logistik',
-    org: 'Polres Bogor Cibinong',
-    period: '2023',
-    type: 'Perusahaan Pemerintah',
-    description: 'Digitalisasi administrasi logistik; efisiensi meningkat 30%.',
-    color: '#9CCAFF',
   },
   {
     id: 8,
