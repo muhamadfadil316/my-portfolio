@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight, Github, Linkedin, Mail, MapPin, Sparkles } from "lucide-react";
+import { ArrowDown, ArrowUpRight, BrainCircuit, Github, Instagram, Linkedin, Mail, MapPin, Mic2, Sparkles } from "lucide-react";
 import { profile, techStack } from "../../data";
 import { useTypingEffect } from "../../hooks/useTypingEffect";
 
@@ -89,16 +89,25 @@ export function HeroSection() {
                   icon: <Github size={17} />,
                   href: profile.github,
                   label: "GitHub",
+                  color: "#F1F6FF",
                 },
                 {
                   icon: <Linkedin size={17} />,
                   href: profile.linkedin,
                   label: "LinkedIn",
+                  color: "#70B7FF",
+                },
+                {
+                  icon: <Instagram size={17} />,
+                  href: profile.instagram,
+                  label: "Instagram",
+                  color: "#E5A5FF",
                 },
                 {
                   icon: <Mail size={17} />,
                   href: `mailto:${profile.email}`,
                   label: "Email",
+                  color: "#AFCFFF",
                 },
               ].map((s) => (
                 <a
@@ -108,7 +117,8 @@ export function HeroSection() {
                   rel="noopener noreferrer"
                   title={s.label}
                   aria-label={s.label}
-                  className="rounded-full border border-border bg-white/[0.025] p-2.5 text-text-dim transition-all duration-200 hover:border-accent/40 hover:bg-accent/10 hover:text-accent"
+                  style={{ "--social-color": s.color }}
+                  className="social-link rounded-full border border-border bg-white/[0.025] p-2.5 text-text-dim"
                 >
                   {s.icon}
                 </a>
@@ -152,6 +162,14 @@ export function HeroSection() {
                     <p className="font-mono text-[9px] uppercase tracking-[0.12em] text-text-dim">events hosted</p>
                   </div>
                 </div>
+              </div>
+              <div className="hero-float-badge hero-float-badge-one glass absolute -left-5 top-[24%] z-20 flex items-center gap-2 rounded-full px-3 py-2 text-xs text-text shadow-[0_12px_30px_rgba(0,0,0,0.28)]" aria-hidden="true">
+                <span className="flex h-7 w-7 items-center justify-center rounded-full bg-accent/15 text-accent"><BrainCircuit size={15} /></span>
+                <span className="font-mono text-[9px] tracking-[0.12em]">AI BUILDER</span>
+              </div>
+              <div className="hero-float-badge hero-float-badge-two glass absolute -right-4 bottom-[22%] z-20 flex items-center gap-2 rounded-full px-3 py-2 text-xs text-text shadow-[0_12px_30px_rgba(0,0,0,0.28)]" aria-hidden="true">
+                <span className="flex h-7 w-7 items-center justify-center rounded-full bg-accent/15 text-accent"><Mic2 size={15} /></span>
+                <span className="font-mono text-[9px] tracking-[0.12em]">ON STAGE</span>
               </div>
             </div>
           </div>
