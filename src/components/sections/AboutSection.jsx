@@ -8,7 +8,7 @@ export function AboutSection() {
         <SectionTitle
           label="About Me"
           title="Siapa saya?"
-          subtitle="AI, teknologi, dan komunikasi."
+          subtitle="Saya tertarik pada AI dan teknologi, serta senang berbagi ide melalui komunikasi dan public speaking."
         />
 
         <div className="grid lg:grid-cols-2 gap-12 items-start">

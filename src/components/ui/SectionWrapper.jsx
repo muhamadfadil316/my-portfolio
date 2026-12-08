@@ -7,9 +7,7 @@ export function SectionWrapper({ id, children, className = '' }) {
     <section
       id={id}
       ref={ref}
-      className={`transition-all duration-600 ${
-        isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-      } ${className}`}
+      className={`section-reveal ${isVisible ? 'is-visible' : ''} ${className}`}
     >
       {children}
     </section>

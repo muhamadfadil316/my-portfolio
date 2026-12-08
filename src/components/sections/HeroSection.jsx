@@ -24,10 +24,10 @@ export function HeroSection() {
     <section id="hero" className="relative isolate min-h-screen overflow-hidden">
       <div className="pointer-events-none absolute inset-0">
         <div
-          className="absolute -left-40 top-20 h-[26rem] w-[26rem] rounded-full bg-accent/5 blur-3xl"
+          className="hero-orb hero-orb-one absolute -left-40 top-20 h-[26rem] w-[26rem] rounded-full bg-accent/5 blur-3xl"
         />
         <div
-          className="absolute -right-36 top-1/3 h-96 w-96 rounded-full bg-accent-2/[0.03] blur-3xl"
+          className="hero-orb hero-orb-two absolute -right-36 top-1/3 h-96 w-96 rounded-full bg-accent-2/[0.03] blur-3xl"
         />
         <div
           className="absolute inset-0 opacity-[0.02]"
@@ -42,33 +42,33 @@ export function HeroSection() {
       <div className="relative mx-auto max-w-6xl px-5 pb-14 pt-28 sm:px-6 sm:pb-20 sm:pt-32">
         <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
           <div className="max-w-2xl">
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-accent/25 bg-accent/8 px-3.5 py-2">
+            <div className="hero-enter mb-6 inline-flex items-center gap-2 rounded-full border border-accent/25 bg-accent/8 px-3.5 py-2">
               <Sparkles size={14} className="text-accent" />
               <span className="font-mono text-[10px] tracking-[0.2em] text-accent sm:text-xs">
                 AI ENGINEER <span className="mx-1.5 text-accent/50">/</span> COMMUNICATOR
               </span>
             </div>
 
-            <h1 className="mb-5 font-display text-[2.65rem] font-semibold leading-[1.03] tracking-[-0.055em] text-text sm:text-6xl lg:text-7xl">
+            <h1 className="hero-enter hero-delay-1 mb-5 font-display text-[2.65rem] font-semibold leading-[1.03] tracking-[-0.055em] text-text sm:text-6xl lg:text-7xl">
               {nameParts[0]}<br />
               <span className="gradient-text">{nameParts.slice(1).join(" ")}</span>
             </h1>
 
-            <p className="mb-5 max-w-xl text-sm leading-7 text-text-dim sm:text-base">
+            <p className="hero-enter hero-delay-2 mb-5 max-w-xl text-sm leading-7 text-text-dim sm:text-base">
               {profile.bio}
             </p>
 
-            <p className="mb-3 text-xs font-medium uppercase tracking-[0.16em] text-accent-2 sm:text-sm">
+            <p className="hero-enter hero-delay-3 mb-3 text-xs font-medium uppercase tracking-[0.16em] text-accent-2 sm:text-sm">
               {profile.tagline}
             </p>
-            <div className="mb-7 min-h-6">
+            <div className="hero-enter hero-delay-4 mb-7 min-h-6">
               <p className="font-mono text-xs text-text-dim sm:text-sm">
                 <span className="text-accent">{typedText}</span>
                 <span className="ml-1 animate-pulse text-accent-2">|</span>
               </p>
             </div>
 
-            <div className="mb-8 flex flex-col gap-3 sm:flex-row">
+            <div className="hero-enter hero-delay-5 mb-8 flex flex-col gap-3 sm:flex-row">
               <button
                 onClick={() => handleScroll("#expertise")}
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#4F8FFF] px-6 py-3 font-semibold text-white shadow-[0_14px_36px_rgba(79,143,255,0.28)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#75A8FF] active:scale-[0.98] sm:w-auto"
@@ -83,7 +83,7 @@ export function HeroSection() {
               </button>
             </div>
 
-            <div className="flex flex-wrap items-center gap-3">
+            <div className="hero-enter hero-delay-6 flex flex-wrap items-center gap-3">
               {[
                 {
                   icon: <Github size={17} />,
@@ -127,11 +127,11 @@ export function HeroSection() {
             </div>
           </div>
 
-          <div className="relative mx-auto flex w-full max-w-[25rem] items-center justify-center lg:ml-auto">
+          <div className="hero-enter hero-delay-3 relative mx-auto flex w-full max-w-[25rem] items-center justify-center lg:ml-auto">
             <div className="absolute inset-5 rounded-full bg-accent/10 blur-3xl" />
             <div className="relative w-full">
               <div className="absolute -inset-3 rounded-[2.25rem] border border-dashed border-accent/25" />
-              <div className="glow-blue relative z-10 aspect-[4/4.7] overflow-hidden rounded-[2rem] border border-accent/25 bg-surface shadow-[0_30px_80px_rgba(0,0,0,0.45)]">
+              <div className="hero-portrait glow-blue relative z-10 aspect-[4/4.7] overflow-hidden rounded-[2rem] border border-accent/25 bg-surface shadow-[0_30px_80px_rgba(0,0,0,0.45)]">
                 <img
                   src="/profile.JPEG"
                   alt={profile.name}
@@ -173,7 +173,7 @@ export function HeroSection() {
         <div className="mt-8 flex justify-center sm:mt-10">
           <button
             onClick={() => handleScroll("#about")}
-            className="flex items-center gap-2 text-text-dim transition-colors hover:text-accent"
+            className="scroll-cue flex items-center gap-2 text-text-dim transition-colors hover:text-accent"
           >
             <span className="font-mono text-[10px] uppercase tracking-[0.22em]">Discover more</span>
             <ArrowDown size={14} />
