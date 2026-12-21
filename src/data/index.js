@@ -274,7 +274,7 @@ export const experiences = [
     org: 'Proxsis Academy',
     period: 'Juli 2026 - Sekarang',
     type: 'Program',
-    description: 'Memandu pelatihan profesional di Proxsis Academy.',
+    description: 'Berperan sebagai co-fasilitator dalam pelatihan profesional di Proxsis Academy, mendampingi fasilitator utama serta menjaga sesi tetap interaktif dan berjalan lancar.',
     color: '#EAF5FF',
   },
   {
